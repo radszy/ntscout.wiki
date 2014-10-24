@@ -4,7 +4,7 @@ This guide explains how each element of the application works. For detailed info
 
 Main window consist of menubar, single page and navigation buttons. Back button goes to previous page and next to next page.
 
-Key navigation (applies to all pages):
+Key navigation:
 * Next button reacts on Return (Enter)
 * Back button reacts on Backspace
 * Tab changes focus onto next element
