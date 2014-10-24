@@ -10,6 +10,12 @@ Login page only checks if provided username and accesskey are correct. This is n
 
 ### Grid Page
 
+On grid page you select countries you want to search in and nationalities of players you are looking for. To ease selection, you have few tools you can use: sorting, lookup (updates results on each key press), select all countries/nationalities, unselect all and show selected. Clicking on a desired country, shows search dialog.
+
+### Search Dialog
+
+In search dialog you can specify the details of a search.
+
 ### Progress Page
 
 ### Summary Page
