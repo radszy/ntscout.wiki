@@ -1,0 +1,1 @@
+This guide explains how to use NTScout.
