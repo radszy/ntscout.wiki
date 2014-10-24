@@ -44,7 +44,7 @@ Total number of requests for each division (including bot teams):
 5. (1 + 256 + 256 * 16) = **4353**
 6. (1 + 512 + 512 * 16) = **8705**
 
-In practice, with the option 'search in bot teams'=no, numbers of requests for division 5 & 6 will be cut down drastically.
+In practice, with the option 'search in bot teams'=no, numbers of requests for division 5 & 6 will be cut down drastically. Still, it's better to not choose them at all (or at the very least the 6th).
 
 Once you are done with selecting divisions, you can save your selection as default. This is useful if you want to select all countries at once (via tool button) or select country through key navigation. Note that the selection will persist even if you close application.
 
@@ -54,4 +54,21 @@ By clicking Ok, you apply the changes. Clicking cancel discards any changes.
 
 ### Progress Page
 
+Progress page shows only progress of the running search. Numbers next to 'Divisions', 'Leagues' and 'Teams' mean number of requests - 'done / total'. Whilst numbers next to 'Players' mean number of filtered players. Pressing back button during search can freeze application (very rare). 
+
 ### Summary Page
+
+Summary page shows only number of players found (that meets your criteria). With the open buttons you can open _file_ in your default application for .csv files or open _directory_in which the result file is located.
+
+### Settings Dialog
+
+You can open settings in menubar -> tools -> settings. 
+
+**Concurrent taks**: Number of threads used to fetch all data. The general idea is to use X threads (where X is the number of your CPU cores - set by default). However, in applications like this (IO bound), you can gain some advantage by setting higher number. The optimal number can vary depending on your CPU, OS and number of selected leagues. Setting too high number can lead to application or OS freeze.
+
+Note: for N leagues, program will use at most N threads.
+
+**Metrics**: Used to format player height to specifiec metric.
+
+**Search in Bot teams**: Specifies whether program should include players of Bot teams in search results.
+Bot team is a team controlled by computer.
