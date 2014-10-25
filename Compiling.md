@@ -21,3 +21,6 @@ Option #2: via github project page - go to https://github.com/rsxee/NTScout, on 
 Open Qt Creator, choose 'Open project', navigate to _ntscout_files/source/ntscout_ and choose _NTScout.pro_. If the project page shows up, click on 'Configure project'. If on the left panel (above green arrow) there's 'Debug', click on it and change to 'Release'. You should be done now, click on green arrow (CTRL+R), program will be build and run.
 
 If you want to run it from executable, you'll have to set the directory in similar way as it is in release package. Executable can be found in separate folder (same directory as ntscout_files folder). Library files can be found in _QtSDK_files/.../qt_verion/.../bin_
+
+***
+If there's something unclear, ask me to improve this guide!
