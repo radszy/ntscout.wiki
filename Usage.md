@@ -72,3 +72,7 @@ Note: for N leagues, program will use at most N threads.
 
 **Search in Bot teams**: Specifies whether program should include players of Bot teams in search results.
 Bot team is a team controlled by computer.
+
+
+***
+If there's something unclear, ask me to improve this guide!
