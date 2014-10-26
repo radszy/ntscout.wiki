@@ -58,7 +58,9 @@ Progress page shows only progress of the running search. Numbers next to 'Divisi
 
 ### Summary Page
 
-Summary page shows only number of players found (that meets your criteria). With the open buttons you can open _file_ in your default application for .csv files or open _directory_ in which the result file is located.
+Summary page shows only number of players found (that meets your criteria). With the open buttons you can open _result file_ in your default application for .csv files or open _directory_ in which the result file is located.
+
+For best viewing experience of results file you should open them in office like application (Microsoft, Libre, etc.)
 
 ### Settings Dialog
 
