@@ -73,6 +73,17 @@ Note: for N leagues, program will use at most N threads.
 **Search in Bot teams**: Specifies whether program should include players of Bot teams in search results.
 Bot team is a team controlled by computer.
 
+### Update
+
+Update calls external program (Updater) to update binary and data files. Updater always updates country data - adds new countries (if there are any) and updates number of users and divisions. If there's new country, flag will be automatically downloaded. Updater also checks for new releases, if there's any new, it will be downloaded, unpacked and copied to your original folder (replacing old files), finally it will clean up after itself and run NTScout. Updater doesn't delete your results, but it does your settings! Updater generates log file in logs folder, in case of failure please send me your logs!
+
+### Report a bug
+
+Report a bug opens github issuse page in your browser, however you need to have account to add new issues. If that's a problem you can always post issues in original thread at buzzerbeater forum.
+
+### About NTScout
+
+About NTScout opens original thread of this application at buzzerbeater forum in your browser. You may need to be already logged in, or else buzzerbeater will just display login page. 
 
 ***
 If there's something unclear, ask me to improve this guide!
