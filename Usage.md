@@ -48,7 +48,7 @@ In practice, with the option 'search in bot teams'=no, numbers of requests for d
 
 Once you are done with selecting divisions, you can save your selection as default. This is useful if you want to select all countries at once (via tool button) or select country through key navigation. Note that the selection will persist even if you close application.
 
-Selecting desired player nationalities is similar, enable the second groupbox by clicking it's checkbox. The selection of parameters does **not** affect program speed. It's fine to set parameters range as broad as possible (you can always filter data in office application). Option 'save as default' in this groupbox works identical as the other one.
+Selecting players nationality is similar, enable the second groupbox by clicking it's checkbox. The selection of parameters does **not** affect program speed. It's fine to set parameters range as broad as possible (you can always filter data in office application). Option 'save as default' in this groupbox works identical as the other one.
 
 By clicking Ok, you apply the changes. Clicking cancel discards any changes.
 
