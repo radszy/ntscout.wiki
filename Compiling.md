@@ -2,7 +2,7 @@ This guide explains how to compile NTScout for Windows, Linux and Mac.
 
 ### Download and install Qt SDK
 
-Go to https://qt-project.org/downloads, choose the online installer (if you know what to select) or click 'Show downloads' and choose:
+Go to https://qt-project.org/downloads, we are looking for open source version, choose the online installer (if you know what to select later in options) or click 'Show downloads' and choose:
 
 * for Windows: with MinGW (if you have Visual Studio installed, you can choose the version with VS)
 * for Linux: the one that fits your system architecture
