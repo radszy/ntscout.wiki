@@ -1,0 +1,1 @@
+do I need to choose a kit? because no matter what I do I cannot click on configure project
